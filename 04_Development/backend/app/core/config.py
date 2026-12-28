@@ -33,10 +33,10 @@ class Settings(BaseSettings):
     # SMTP Config
     SMTP_HOST: str = "smtp.zoho.in"
     SMTP_PORT: int = 465
-    SMTP_USER: str = "lyfspot@zohomail.in"
+    SMTP_USER: str = "yrecall.app@gmail.com"
     SMTP_PASSWORD: str = "" # Set in .env
     SMTP_USE_TLS: bool = True
-    EMAIL_FROM: str = "YRecall <lyfspot@zohomail.in>"
+    EMAIL_FROM: str = "YRecall <yrecall.app@gmail.com>"
 
     # Resend Email Config & Official Email Identities
     RESEND_API_KEY: str = ""
