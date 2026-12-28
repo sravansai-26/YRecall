@@ -14,7 +14,7 @@ async def test_email_zoho():
     try:
         contact_req = ContactRequest(
             name="Real Test User",
-            email="sai1234comon@gmail.com",
+            email="yrecall.app@gmail.com",
             subject="Testing Zoho Inbox Delivery",
             message="This is a test message to see if Zoho receives the email from Resend. The button color issue will also be fixed."
         )
